@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#273469">
+  <meta name="description" content="Learn Turkish, Italian, French and Spanish side by side.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/polyglot.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Polyglot 4</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><div class="logo">P4</div><div><h1>Polyglot 4</h1><p>Four languages. One journey.</p></div></div>
+    <span id="connection" class="status">Checking connection…</span>
+  </header>
+  <main>
+    <section class="intro"><p class="eyebrow">YOUR DAILY LANGUAGE BOOST</p><h2>Learn a little.<br><em>Speak a lot.</em></h2><p>Explore useful phrases in Turkish, Italian, French and Spanish — together.</p></section>
+    <section class="controls"><label for="category">Choose a topic</label><select id="category"><option value="greetings">Greetings</option><option value="shopping">Shopping</option><option value="restaurants">Restaurants</option><option value="travel">Travel</option><option value="conversation">Conversation</option><option value="daily">Everyday life</option></select><input id="search" type="search" placeholder="Search a phrase…" aria-label="Search phrases"></section>
+    <section class="language-key"><span>🇹🇷 Turkish</span><span>🇮🇹 Italian</span><span>🇫🇷 French</span><span>🇪🇸 Spanish</span></section>
+    <section id="phrases" class="phrases" aria-live="polite"></section>
+    <section class="quiz"><p class="eyebrow">QUICK PRACTICE</p><h2>Check what you remember</h2><p id="quiz-prompt">Ready for a quick question?</p><div id="quiz-options" class="quiz-options"></div><p id="quiz-feedback" class="feedback" aria-live="polite"></p><button id="next-question" class="primary">Start practice</button><div class="score-line"><span>Session score</span><strong id="score">0 / 0</strong></div></section>
+    <section class="note"><strong>Offline tip</strong><p>Open the app once while online to save its lessons. Speech playback depends on the voices installed on your Android phone; some voices may need internet.</p></section>
+  </main>
+  <footer>Polyglot 4 · Learn at your own pace</footer>
+  <script src="./app.js"></script>
+</body>
+</html>
