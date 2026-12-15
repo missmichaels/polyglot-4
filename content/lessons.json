@@ -1,5 +1,1539 @@
 {
-  "version": 1,
-  "publishedAt": "2026-12-10T00:00:00Z",
-  "lessons": {}
+  "version": 2,
+  "courseTitle": "Polyglot 4 · 52-week beginner journey",
+  "startDate": "2026-12-15",
+  "releaseIntervalDays": 7,
+  "publishedAt": "2026-12-15T07:42:57.577Z",
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Hello and introductions",
+      "focus": "Greet someone and introduce yourself.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "greetings",
+      "lessons": {
+        "greetings": [
+          {
+            "en": "My name is…",
+            "tr": [
+              "Benim adım…",
+              "beh-NEEM ah-duhm"
+            ],
+            "it": [
+              "Mi chiamo…",
+              "mee KYAH-moh"
+            ],
+            "fr": [
+              "Je m’appelle…",
+              "zhuh mah-PELL"
+            ],
+            "es": [
+              "Me llamo…",
+              "meh YAH-moh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 2,
+      "title": "Polite words",
+      "focus": "Use please, thank you and excuse me.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "greetings",
+      "lessons": {
+        "greetings": [
+          {
+            "en": "Thank you very much.",
+            "tr": [
+              "Çok teşekkür ederim.",
+              "chok teh-shek-KOOR eh-deh-reem"
+            ],
+            "it": [
+              "Grazie mille.",
+              "GRAHT-tsyeh MEEL-leh"
+            ],
+            "fr": [
+              "Merci beaucoup.",
+              "mehr-SEE boh-KOO"
+            ],
+            "es": [
+              "Muchas gracias.",
+              "MOO-chahs GRAH-syahs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 3,
+      "title": "Where are you from?",
+      "focus": "Ask about someone's home country.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "Where are you from?",
+            "tr": [
+              "Nerelisin?",
+              "neh-reh-lee-SEEN"
+            ],
+            "it": [
+              "Di dove sei?",
+              "dee DOH-veh say"
+            ],
+            "fr": [
+              "Tu viens d’où ?",
+              "tew vyehn DOO"
+            ],
+            "es": [
+              "¿De dónde eres?",
+              "deh DON-deh EH-rehs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 4,
+      "title": "Countries and languages",
+      "focus": "Say which languages you speak.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I speak a little…",
+            "tr": [
+              "Biraz … konuşuyorum.",
+              "bee-RAHZ koh-noo-SHOO-yo-room"
+            ],
+            "it": [
+              "Parlo un po’…",
+              "PAR-loh oon poh"
+            ],
+            "fr": [
+              "Je parle un peu…",
+              "zhuh parl uhn puh"
+            ],
+            "es": [
+              "Hablo un poco…",
+              "AH-bloh oon POH-koh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 5,
+      "title": "Numbers 1–10",
+      "focus": "Count and ask for a quantity.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "I would like two, please.",
+            "tr": [
+              "İki tane istiyorum, lütfen.",
+              "ee-KEE tah-NEH ees-tee-YOH-room LEWT-fen"
+            ],
+            "it": [
+              "Ne vorrei due, per favore.",
+              "neh vohr-RAY DOO-eh pehr fah-VOH-reh"
+            ],
+            "fr": [
+              "J’en voudrais deux, s’il vous plaît.",
+              "zhahn voo-DREH DUH seel voo PLEH"
+            ],
+            "es": [
+              "Quisiera dos, por favor.",
+              "kee-SYEH-rah dos por fah-VOR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 6,
+      "title": "Days and plans",
+      "focus": "Ask what day it is.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "What day is it today?",
+            "tr": [
+              "Bugün günlerden ne?",
+              "boo-GOON goon-lehr-DEN neh"
+            ],
+            "it": [
+              "Che giorno è oggi?",
+              "keh JOR-noh eh OJ-jee"
+            ],
+            "fr": [
+              "Quel jour sommes-nous aujourd’hui ?",
+              "kel zhoor som-NOO oh-zhoor-DWEE"
+            ],
+            "es": [
+              "¿Qué día es hoy?",
+              "keh DEE-ah ehs oy"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 7,
+      "title": "Time",
+      "focus": "Ask the time.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "What time is it?",
+            "tr": [
+              "Saat kaç?",
+              "sah-AHT kahch"
+            ],
+            "it": [
+              "Che ore sono?",
+              "keh OH-reh SOH-noh"
+            ],
+            "fr": [
+              "Quelle heure est-il ?",
+              "kel uhr eh-TEEL"
+            ],
+            "es": [
+              "¿Qué hora es?",
+              "keh OH-rah ehs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 8,
+      "title": "Family",
+      "focus": "Talk about your family.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "This is my family.",
+            "tr": [
+              "Bu benim ailem.",
+              "boo beh-NEEM eye-LEHM"
+            ],
+            "it": [
+              "Questa è la mia famiglia.",
+              "KWEH-stah eh lah MEE-ah fah-MEEL-yah"
+            ],
+            "fr": [
+              "Voici ma famille.",
+              "vwah-SEE mah fah-MEE"
+            ],
+            "es": [
+              "Esta es mi familia.",
+              "EHS-tah ehs mee fah-MEE-lyah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 9,
+      "title": "Describing people",
+      "focus": "Describe someone simply.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "She is very kind.",
+            "tr": [
+              "O çok nazik.",
+              "oh chok nah-ZEEK"
+            ],
+            "it": [
+              "Lei è molto gentile.",
+              "lay eh MOL-toh jen-TEE-leh"
+            ],
+            "fr": [
+              "Elle est très gentille.",
+              "el eh treh zhahn-TEE"
+            ],
+            "es": [
+              "Ella es muy amable.",
+              "EH-yah ehs mwee ah-MAH-bleh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 10,
+      "title": "Food basics",
+      "focus": "Say what you like to eat.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "restaurants",
+      "lessons": {
+        "restaurants": [
+          {
+            "en": "I like fresh fruit.",
+            "tr": [
+              "Taze meyveleri severim.",
+              "TAH-zeh meyv-eh-LEH-ree seh-veh-REEM"
+            ],
+            "it": [
+              "Mi piace la frutta fresca.",
+              "mee PYAH-cheh lah FROOT-tah FRES-kah"
+            ],
+            "fr": [
+              "J’aime les fruits frais.",
+              "zhem lay frwee freh"
+            ],
+            "es": [
+              "Me gusta la fruta fresca.",
+              "meh GOOS-tah lah FROO-tah FRES-kah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 11,
+      "title": "At a café",
+      "focus": "Order a drink.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "restaurants",
+      "lessons": {
+        "restaurants": [
+          {
+            "en": "A coffee, please.",
+            "tr": [
+              "Bir kahve, lütfen.",
+              "beer kah-VEH LEWT-fen"
+            ],
+            "it": [
+              "Un caffè, per favore.",
+              "oon kahf-FEH pehr fah-VOH-reh"
+            ],
+            "fr": [
+              "Un café, s’il vous plaît.",
+              "uhn kah-FEH seel voo PLEH"
+            ],
+            "es": [
+              "Un café, por favor.",
+              "oon kah-FEH por fah-VOR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 12,
+      "title": "At a restaurant",
+      "focus": "Ask for the menu.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "restaurants",
+      "lessons": {
+        "restaurants": [
+          {
+            "en": "Could I see the menu?",
+            "tr": [
+              "Menüyü görebilir miyim?",
+              "meh-new-YEW guh-reh-bee-LEER mee-yeem"
+            ],
+            "it": [
+              "Posso vedere il menù?",
+              "POS-soh veh-DEH-reh eel meh-NOO"
+            ],
+            "fr": [
+              "Je peux voir le menu ?",
+              "zhuh puh vwar luh meh-NEW"
+            ],
+            "es": [
+              "¿Puedo ver el menú?",
+              "PWEH-doh vehr el meh-NOO"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 13,
+      "title": "Shopping",
+      "focus": "Ask the price.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "How much does this cost?",
+            "tr": [
+              "Bu ne kadar?",
+              "boo neh kah-DAHR"
+            ],
+            "it": [
+              "Quanto costa questo?",
+              "KWAN-toh KOS-tah KWEH-stoh"
+            ],
+            "fr": [
+              "Combien coûte ceci ?",
+              "kohm-BYEHN koot suh-SEE"
+            ],
+            "es": [
+              "¿Cuánto cuesta esto?",
+              "KWAN-toh KWEHS-tah EHS-toh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 14,
+      "title": "Colours",
+      "focus": "Ask for a colour.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "Do you have this in blue?",
+            "tr": [
+              "Bunun mavisi var mı?",
+              "boo-NOON mah-vee-SEE vahr muh"
+            ],
+            "it": [
+              "Ce l’avete in blu?",
+              "cheh lah-VEH-teh een BLOO"
+            ],
+            "fr": [
+              "Vous l’avez en bleu ?",
+              "voo lah-VAY ahn BLUH"
+            ],
+            "es": [
+              "¿Lo tiene en azul?",
+              "loh TYEH-neh ehn ah-SOOL"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 15,
+      "title": "Clothes",
+      "focus": "Ask to try something on.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "Can I try this on?",
+            "tr": [
+              "Bunu deneyebilir miyim?",
+              "boo-NOO deh-neh-yeh-bee-LEER mee-yeem"
+            ],
+            "it": [
+              "Posso provarlo?",
+              "POS-soh proh-VAHR-loh"
+            ],
+            "fr": [
+              "Je peux l’essayer ?",
+              "zhuh puh leh-seh-YAY"
+            ],
+            "es": [
+              "¿Me lo puedo probar?",
+              "meh loh PWEH-doh proh-BAHR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 16,
+      "title": "Directions",
+      "focus": "Ask where something is.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "Where is the nearest bus stop?",
+            "tr": [
+              "En yakın otobüs durağı nerede?",
+              "en yah-KUHN oh-toh-BEWS doo-rah-UH neh-reh-DEH"
+            ],
+            "it": [
+              "Dov’è la fermata dell’autobus più vicina?",
+              "doh-VEH lah fehr-MAH-tah del-OW-toh-boos pyoo vee-CHEE-nah"
+            ],
+            "fr": [
+              "Où est l’arrêt de bus le plus proche ?",
+              "oo eh lah-REH duh boos luh plew PROSH"
+            ],
+            "es": [
+              "¿Dónde está la parada de autobús más cercana?",
+              "DON-deh ehs-TAH lah pah-RAH-dah deh ow-toh-BOOS mahs sehr-KAH-nah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 17,
+      "title": "Transport",
+      "focus": "Buy a ticket.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "One ticket, please.",
+            "tr": [
+              "Bir bilet, lütfen.",
+              "beer bee-LET LEWT-fen"
+            ],
+            "it": [
+              "Un biglietto, per favore.",
+              "oon bee-LYET-toh pehr fah-VOH-reh"
+            ],
+            "fr": [
+              "Un billet, s’il vous plaît.",
+              "uhn bee-YEH seel voo PLEH"
+            ],
+            "es": [
+              "Un billete, por favor.",
+              "oon bee-YEH-teh por fah-VOR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 18,
+      "title": "At the hotel",
+      "focus": "Check in.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "I have a reservation.",
+            "tr": [
+              "Rezervasyonum var.",
+              "reh-zehr-vahs-YOH-noom vahr"
+            ],
+            "it": [
+              "Ho una prenotazione.",
+              "oh OO-nah preh-noh-tah-TSYOH-neh"
+            ],
+            "fr": [
+              "J’ai une réservation.",
+              "zhay ewn reh-zehr-vah-SYOHN"
+            ],
+            "es": [
+              "Tengo una reserva.",
+              "TEN-goh OO-nah reh-SEHR-bah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 19,
+      "title": "Weather",
+      "focus": "Talk about the weather.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "It is sunny today.",
+            "tr": [
+              "Bugün hava güneşli.",
+              "boo-GOON hah-VAH gew-NESH-lee"
+            ],
+            "it": [
+              "Oggi c’è il sole.",
+              "OJ-jee cheh eel SOH-leh"
+            ],
+            "fr": [
+              "Il fait beau aujourd’hui.",
+              "eel feh boh oh-zhoor-DWEE"
+            ],
+            "es": [
+              "Hoy hace sol.",
+              "oy AH-seh sol"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 20,
+      "title": "Daily routine",
+      "focus": "Describe your morning.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "I wake up early.",
+            "tr": [
+              "Erken uyanırım.",
+              "EHR-ken oo-yah-nuh-RUHM"
+            ],
+            "it": [
+              "Mi sveglio presto.",
+              "mee ZVEH-lyoh PRES-toh"
+            ],
+            "fr": [
+              "Je me réveille tôt.",
+              "zhuh muh ray-VAY TOH"
+            ],
+            "es": [
+              "Me despierto temprano.",
+              "meh dehs-PYEHR-toh tehm-PRAH-noh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 21,
+      "title": "At home",
+      "focus": "Talk about your home.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "I live in a small apartment.",
+            "tr": [
+              "Küçük bir dairede yaşıyorum.",
+              "kew-CHook beer dah-ee-REH-deh yah-shuh-YOH-room"
+            ],
+            "it": [
+              "Abito in un piccolo appartamento.",
+              "AH-bee-toh een oon PEEK-koh-loh ahp-par-tah-MEN-toh"
+            ],
+            "fr": [
+              "J’habite dans un petit appartement.",
+              "zhah-BEET dahn uhn puh-TEE-tah-par-tuh-MAHN"
+            ],
+            "es": [
+              "Vivo en un apartamento pequeño.",
+              "BEE-boh ehn oon ah-pahr-tah-MEN-toh peh-KEH-nyoh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 22,
+      "title": "Work and study",
+      "focus": "Say what you do.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I am a teacher.",
+            "tr": [
+              "Ben öğretmenim.",
+              "ben uh-reht-MEH-neem"
+            ],
+            "it": [
+              "Sono insegnante.",
+              "SOH-noh een-seh-NYAHN-teh"
+            ],
+            "fr": [
+              "Je suis professeur.",
+              "zhuh swee proh-feh-SUHR"
+            ],
+            "es": [
+              "Soy profesor / profesora.",
+              "soy proh-feh-SOR / proh-feh-SOH-rah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 23,
+      "title": "Hobbies",
+      "focus": "Talk about free time.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I enjoy reading.",
+            "tr": [
+              "Kitap okumaktan hoşlanırım.",
+              "kee-TAHP oh-koo-MAHK-tahn hosh-lah-NUHM"
+            ],
+            "it": [
+              "Mi piace leggere.",
+              "mee PYAH-cheh LED-jeh-reh"
+            ],
+            "fr": [
+              "J’aime lire.",
+              "zhem LEER"
+            ],
+            "es": [
+              "Me gusta leer.",
+              "meh GOOS-tah leh-EHR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 24,
+      "title": "Sports",
+      "focus": "Say what sport you play.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I play tennis.",
+            "tr": [
+              "Tenis oynuyorum.",
+              "TEH-nees oy-noo-YOH-room"
+            ],
+            "it": [
+              "Gioco a tennis.",
+              "JOH-koh ah TEN-nees"
+            ],
+            "fr": [
+              "Je joue au tennis.",
+              "zhuh zhoo oh teh-NEES"
+            ],
+            "es": [
+              "Juego al tenis.",
+              "HWEH-goh al TEH-nees"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 25,
+      "title": "Invitations",
+      "focus": "Invite someone.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "Would you like to come with me?",
+            "tr": [
+              "Benimle gelmek ister misin?",
+              "beh-NEEM-leh gel-MEK ees-tehr mee-seen"
+            ],
+            "it": [
+              "Vuoi venire con me?",
+              "vwoy veh-NEE-reh kohn meh"
+            ],
+            "fr": [
+              "Tu veux venir avec moi ?",
+              "tew vuh veh-NEER ah-VEHK mwah"
+            ],
+            "es": [
+              "¿Quieres venir conmigo?",
+              "KYEH-rehs beh-NEER kohn-MEE-goh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 26,
+      "title": "Making plans",
+      "focus": "Suggest a time.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "Let's meet tomorrow.",
+            "tr": [
+              "Yarın buluşalım.",
+              "yah-RUHN boo-loo-SHAH-luhm"
+            ],
+            "it": [
+              "Vediamoci domani.",
+              "veh-DYAH-moh-chee doh-MAH-nee"
+            ],
+            "fr": [
+              "Retrouvons-nous demain.",
+              "reh-troo-VOHN-noo duh-MEHN"
+            ],
+            "es": [
+              "Quedamos mañana.",
+              "keh-DAH-mos mah-NYAH-nah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 27,
+      "title": "Feelings",
+      "focus": "Say how you feel.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I am happy today.",
+            "tr": [
+              "Bugün mutluyum.",
+              "boo-GOON moot-LOO-yoom"
+            ],
+            "it": [
+              "Oggi sono felice.",
+              "OJ-jee SOH-noh feh-LEE-cheh"
+            ],
+            "fr": [
+              "Je suis heureux / heureuse aujourd’hui.",
+              "zhuh swee uh-RUH / uh-RUHZ oh-zhoor-DWEE"
+            ],
+            "es": [
+              "Hoy estoy feliz.",
+              "oy ehs-TOY feh-LEES"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 28,
+      "title": "Health",
+      "focus": "Explain that you feel unwell.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "I don't feel well.",
+            "tr": [
+              "Kendimi iyi hissetmiyorum.",
+              "ken-dee-MEE ee-YEE hees-set-mee-YOH-room"
+            ],
+            "it": [
+              "Non mi sento bene.",
+              "non mee SEN-toh BEH-neh"
+            ],
+            "fr": [
+              "Je ne me sens pas bien.",
+              "zhuh nuh muh sahn pah BYEHN"
+            ],
+            "es": [
+              "No me encuentro bien.",
+              "noh meh ehn-KWEN-troh BYEHN"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 29,
+      "title": "At the pharmacy",
+      "focus": "Ask for help.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "Can you help me, please?",
+            "tr": [
+              "Bana yardım edebilir misiniz?",
+              "bah-NAH yar-DUHM eh-deh-bee-LEER mee-see-NEEZ"
+            ],
+            "it": [
+              "Può aiutarmi, per favore?",
+              "pwoh ah-yoo-TAHR-mee pehr fah-VOH-reh"
+            ],
+            "fr": [
+              "Pouvez-vous m’aider, s’il vous plaît ?",
+              "poo-VAY voo meh-DAY seel voo PLEH"
+            ],
+            "es": [
+              "¿Puede ayudarme, por favor?",
+              "PWEH-deh ah-yoo-DAHR-meh por fah-VOR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 30,
+      "title": "At the market",
+      "focus": "Ask for fresh produce.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "Are these fresh?",
+            "tr": [
+              "Bunlar taze mi?",
+              "boon-LAHR TAH-zeh mee"
+            ],
+            "it": [
+              "Sono freschi questi?",
+              "SOH-noh FRES-kee KWEH-stee"
+            ],
+            "fr": [
+              "Ils sont frais ?",
+              "eel sohn freh"
+            ],
+            "es": [
+              "¿Están frescos?",
+              "ehs-TAHN FRES-kos"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 31,
+      "title": "Cooking",
+      "focus": "Talk about cooking.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "restaurants",
+      "lessons": {
+        "restaurants": [
+          {
+            "en": "I am making dinner.",
+            "tr": [
+              "Akşam yemeği hazırlıyorum.",
+              "ahk-SHAHM yeh-meh-ee hah-zur-luh-YOH-room"
+            ],
+            "it": [
+              "Sto preparando la cena.",
+              "stoh preh-pah-RAHN-doh lah CHEH-nah"
+            ],
+            "fr": [
+              "Je prépare le dîner.",
+              "zhuh preh-PAR luh dee-NAY"
+            ],
+            "es": [
+              "Estoy preparando la cena.",
+              "ehs-TOY preh-pah-RAHN-doh lah SEH-nah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 32,
+      "title": "Past weekend",
+      "focus": "Say what you did.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "I visited my friend.",
+            "tr": [
+              "Arkadaşımı ziyaret ettim.",
+              "ahr-kah-dah-SHUH-muh zee-yah-RET et-TEEM"
+            ],
+            "it": [
+              "Ho visitato il mio amico.",
+              "oh vee-zee-TAH-toh eel MEE-oh ah-MEE-koh"
+            ],
+            "fr": [
+              "J’ai rendu visite à mon ami.",
+              "zhay rahn-DEW vee-ZEET ah mohn ah-MEE"
+            ],
+            "es": [
+              "Visité a mi amigo.",
+              "bee-see-TEH ah mee ah-MEE-goh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 33,
+      "title": "Yesterday",
+      "focus": "Talk about yesterday.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "Yesterday I stayed at home.",
+            "tr": [
+              "Dün evde kaldım.",
+              "dewn EHV-deh kahl-DUHM"
+            ],
+            "it": [
+              "Ieri sono rimasto a casa.",
+              "YEH-ree SOH-noh ree-MAH-stoh ah KAH-zah"
+            ],
+            "fr": [
+              "Hier, je suis resté à la maison.",
+              "yehr zhuh swee res-TAY ah lah meh-ZOHN"
+            ],
+            "es": [
+              "Ayer me quedé en casa.",
+              "ah-YEHR meh keh-DEH ehn KAH-sah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 34,
+      "title": "Future plans",
+      "focus": "Talk about next week.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "Next week I will study more.",
+            "tr": [
+              "Gelecek hafta daha çok çalışacağım.",
+              "geh-leh-JEK hahf-TAH dah-HAH chok chah-luh-shah-JAH-uhm"
+            ],
+            "it": [
+              "La prossima settimana studierò di più.",
+              "lah PROS-see-mah set-tee-MAH-nah stoo-dyeh-ROH dee pyoo"
+            ],
+            "fr": [
+              "La semaine prochaine, j’étudierai davantage.",
+              "lah suh-MEN proh-SHEN zhay-tew-dee-REH dah-vahn-TAHZH"
+            ],
+            "es": [
+              "La próxima semana estudiaré más.",
+              "lah PROK-see-mah seh-MAH-nah ehs-too-dyah-REH mahs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 35,
+      "title": "Comparisons",
+      "focus": "Compare two things.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "shopping",
+      "lessons": {
+        "shopping": [
+          {
+            "en": "This one is cheaper.",
+            "tr": [
+              "Bu daha ucuz.",
+              "boo dah-HAH oo-JOOZ"
+            ],
+            "it": [
+              "Questo costa meno.",
+              "KWEH-stoh KOS-tah MEH-noh"
+            ],
+            "fr": [
+              "Celui-ci est moins cher.",
+              "suh-LWEE-see eh mwan SHEHR"
+            ],
+            "es": [
+              "Este es más barato.",
+              "EHS-teh ehs mahs bah-RAH-toh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 36,
+      "title": "Preferences",
+      "focus": "Say which you prefer.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I prefer tea to coffee.",
+            "tr": [
+              "Kahvey yerine çayı tercih ederim.",
+              "kah-VEH yeh-REE-neh CHAH-yuh tehr-JEEH eh-deh-REEM"
+            ],
+            "it": [
+              "Preferisco il tè al caffè.",
+              "preh-feh-REES-koh eel teh al kahf-FEH"
+            ],
+            "fr": [
+              "Je préfère le thé au café.",
+              "zhuh preh-FEHR luh tay oh kah-FEH"
+            ],
+            "es": [
+              "Prefiero el té al café.",
+              "preh-FYEH-roh el teh al kah-FEH"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 37,
+      "title": "Asking for repetition",
+      "focus": "Ask someone to repeat.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "Could you repeat that, please?",
+            "tr": [
+              "Tekrar eder misiniz, lütfen?",
+              "tek-RAHR eh-dehr mee-see-NEEZ LEWT-fen"
+            ],
+            "it": [
+              "Può ripetere, per favore?",
+              "pwoh ree-PEH-teh-reh pehr fah-VOH-reh"
+            ],
+            "fr": [
+              "Vous pouvez répéter, s’il vous plaît ?",
+              "voo poo-VAY ray-pay-TAY seel voo PLEH"
+            ],
+            "es": [
+              "¿Puede repetirlo, por favor?",
+              "PWEH-deh reh-peh-TEER-loh por fah-VOR"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 38,
+      "title": "Understanding",
+      "focus": "Check that you understand.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I understand now.",
+            "tr": [
+              "Şimdi anlıyorum.",
+              "SHEEM-dee ahn-luh-YOH-room"
+            ],
+            "it": [
+              "Adesso capisco.",
+              "ah-DES-soh kah-PEES-koh"
+            ],
+            "fr": [
+              "Je comprends maintenant.",
+              "zhuh kohm-PRAHN mahnt-nahn"
+            ],
+            "es": [
+              "Ahora entiendo.",
+              "ah-OH-rah ehn-TYEHN-doh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 39,
+      "title": "Opinions",
+      "focus": "Give a simple opinion.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I think it is interesting.",
+            "tr": [
+              "Bence ilginç.",
+              "BEN-jeh eel-GEENCH"
+            ],
+            "it": [
+              "Penso che sia interessante.",
+              "PEN-soh keh SEE-ah een-teh-res-SAHN-teh"
+            ],
+            "fr": [
+              "Je trouve cela intéressant.",
+              "zhuh troov suh-LAHN-teh-reh-SAHN"
+            ],
+            "es": [
+              "Creo que es interesante.",
+              "KREH-oh keh ehs een-teh-reh-SAHN-teh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 40,
+      "title": "Agreeing and disagreeing",
+      "focus": "Agree politely.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I agree with you.",
+            "tr": [
+              "Sana katılıyorum.",
+              "sah-NAH kah-tuh-luh-YOH-room"
+            ],
+            "it": [
+              "Sono d’accordo con te.",
+              "SOH-noh dahk-KOR-doh kohn teh"
+            ],
+            "fr": [
+              "Je suis d’accord avec toi.",
+              "zhuh swee dah-KOR ah-VEHK twah"
+            ],
+            "es": [
+              "Estoy de acuerdo contigo.",
+              "ehs-TOY deh ah-KWEHR-doh kohn-TEE-goh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 41,
+      "title": "Problems",
+      "focus": "Explain a small problem.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "There is a problem.",
+            "tr": [
+              "Bir sorun var.",
+              "beer soh-ROON vahr"
+            ],
+            "it": [
+              "C’è un problema.",
+              "cheh oon proh-BLEH-mah"
+            ],
+            "fr": [
+              "Il y a un problème.",
+              "eel yah uhn proh-BLEM"
+            ],
+            "es": [
+              "Hay un problema.",
+              "eye oon proh-BLEH-mah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 42,
+      "title": "Lost and found",
+      "focus": "Say you have lost something.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "I have lost my bag.",
+            "tr": [
+              "Çantamı kaybettim.",
+              "chan-tah-MUH kahy-bet-TEEM"
+            ],
+            "it": [
+              "Ho perso la mia borsa.",
+              "oh PEHR-soh lah MEE-ah BOR-sah"
+            ],
+            "fr": [
+              "J’ai perdu mon sac.",
+              "zhay pehr-DEW mohn sahk"
+            ],
+            "es": [
+              "He perdido mi bolso.",
+              "eh pehr-DEE-doh mee BOL-soh"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 43,
+      "title": "Emergencies",
+      "focus": "Ask for urgent help.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "Please call the police.",
+            "tr": [
+              "Lütfen polisi arayın.",
+              "LEWT-fen poh-lee-SEE ah-rah-YUHN"
+            ],
+            "it": [
+              "Per favore, chiami la polizia.",
+              "pehr fah-VOH-reh KYAH-mee lah poh-lee-TSEE-ah"
+            ],
+            "fr": [
+              "Appelez la police, s’il vous plaît.",
+              "ahp-uh-LAY lah poh-LEES seel voo PLEH"
+            ],
+            "es": [
+              "Llame a la policía, por favor.",
+              "YAH-meh ah lah poh-lee-SEE-ah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 44,
+      "title": "Celebrations",
+      "focus": "Wish someone well.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "Happy birthday!",
+            "tr": [
+              "Doğum günün kutlu olsun!",
+              "doh-OOM gew-NEWN KOOT-loo OHL-soon"
+            ],
+            "it": [
+              "Buon compleanno!",
+              "bwohn kohm-pleh-AHN-noh"
+            ],
+            "fr": [
+              "Joyeux anniversaire !",
+              "zhwah-YUH ah-nee-vehr-SEHR"
+            ],
+            "es": [
+              "¡Feliz cumpleaños!",
+              "feh-LEES koom-pleh-AH-nyos"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 45,
+      "title": "Seasons",
+      "focus": "Talk about your favourite season.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "daily",
+      "lessons": {
+        "daily": [
+          {
+            "en": "Spring is my favourite season.",
+            "tr": [
+              "En sevdiğim mevsim ilkbahar.",
+              "en seh-vdee-EEM mev-SEEM eel-kbah-HAHR"
+            ],
+            "it": [
+              "La primavera è la mia stagione preferita.",
+              "lah pree-mah-VEH-rah eh lah MEE-ah stah-JOH-neh preh-feh-REE-tah"
+            ],
+            "fr": [
+              "Le printemps est ma saison préférée.",
+              "luh pran-TAHN eh mah seh-ZOHN preh-fay-RAY"
+            ],
+            "es": [
+              "La primavera es mi estación favorita.",
+              "lah pree-mah-VEH-rah ehs mee ehs-tah-SYON fah-boh-REE-tah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 46,
+      "title": "Travel experiences",
+      "focus": "Say where you have been.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "I have been here before.",
+            "tr": [
+              "Daha önce burada bulundum.",
+              "dah-HAH OHN-jeh boo-rah-DAH boo-loon-DOOM"
+            ],
+            "it": [
+              "Sono già stato qui.",
+              "SOH-noh jah STAH-toh kwee"
+            ],
+            "fr": [
+              "Je suis déjà venu ici.",
+              "zhuh swee day-ZHAH veh-NEW ee-SEE"
+            ],
+            "es": [
+              "Ya he estado aquí antes.",
+              "yah eh ehs-TAH-doh ah-KEE AHN-tehs"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 47,
+      "title": "Making arrangements",
+      "focus": "Confirm a booking.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "What time should we meet?",
+            "tr": [
+              "Saat kaçta buluşalım?",
+              "sah-AHT kahch-TAH boo-loo-SHAH-luhm"
+            ],
+            "it": [
+              "A che ora ci incontriamo?",
+              "ah keh OH-rah chee een-kon-TRYAH-moh"
+            ],
+            "fr": [
+              "À quelle heure nous retrouvons-nous ?",
+              "ah kel uhr noo reh-troo-VOHN-noo"
+            ],
+            "es": [
+              "¿A qué hora quedamos?",
+              "ah keh OH-rah keh-DAH-mos"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 48,
+      "title": "Describing your town",
+      "focus": "Describe your town.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "travel",
+      "lessons": {
+        "travel": [
+          {
+            "en": "My town is beautiful.",
+            "tr": [
+              "Şehrim güzel.",
+              "sheh-REEM gew-ZEL"
+            ],
+            "it": [
+              "La mia città è bella.",
+              "lah MEE-ah cheet-TAH eh BEL-lah"
+            ],
+            "fr": [
+              "Ma ville est belle.",
+              "mah veel eh BEL"
+            ],
+            "es": [
+              "Mi ciudad es bonita.",
+              "mee syoo-DAHD ehs boh-NEE-tah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 49,
+      "title": "Culture and food",
+      "focus": "Talk about traditional food.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "restaurants",
+      "lessons": {
+        "restaurants": [
+          {
+            "en": "This is a traditional dish.",
+            "tr": [
+              "Bu geleneksel bir yemek.",
+              "boo geh-leh-nek-SEL beer yeh-MEK"
+            ],
+            "it": [
+              "Questo è un piatto tradizionale.",
+              "KWEH-stoh eh oon PYAT-toh trah-dee-TSYOH-nah-leh"
+            ],
+            "fr": [
+              "C’est un plat traditionnel.",
+              "seh uhn plah trah-dee-syoh-NEL"
+            ],
+            "es": [
+              "Este es un plato tradicional.",
+              "EHS-teh ehs oon PLAH-toh trah-dee-syoh-NAHL"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 50,
+      "title": "Longer conversations",
+      "focus": "Keep a conversation going.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "What do you recommend?",
+            "tr": [
+              "Ne tavsiye edersiniz?",
+              "neh tahv-see-YEH eh-dehr-see-NEEZ"
+            ],
+            "it": [
+              "Che cosa mi consiglia?",
+              "keh KOH-zah mee kon-SEEL-yah"
+            ],
+            "fr": [
+              "Qu’est-ce que vous conseillez ?",
+              "kess kuh voo kohn-say-YAY"
+            ],
+            "es": [
+              "¿Qué me recomienda?",
+              "keh meh reh-koh-MYEHN-dah"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "week": 51,
+      "title": "Review and confidence",
+      "focus": "Bring together your favourite phrases.",
+      "challenge": "Read the phrase aloud in all four languages. Cover the translations and try to remember each one.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I am learning four languages.",
+            "tr": [
+              "Dört dil öğreniyorum.",
+              "duhrt deel uh-reh-nee-YOH-room"
+            ],
+            "it": [
+              "Sto imparando quattro lingue.",
+              "stoh eem-pah-RAHN-doh KWAHT-troh LEEN-gweh"
+            ],
+            "fr": [
+              "J’apprends quatre langues.",
+              "zhah-PRAHN kat ruh LAHNG"
+            ],
+            "es": [
+              "Estoy aprendiendo cuatro idiomas.",
+              "ehs-TOY ah-prehn-DYEHN-doh KWAH-troh ee-DYOH-mahs"
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }
