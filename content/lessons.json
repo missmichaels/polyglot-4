@@ -1534,6 +1534,36 @@
           }
         ]
       }
+    },
+    {
+      "week": 52,
+      "title": "Your four-language milestone",
+      "focus": "Review what you can say and celebrate your progress.",
+      "challenge": "Introduce yourself, describe your routine, order something, ask for directions and share one future plan in each language.",
+      "category": "conversation",
+      "lessons": {
+        "conversation": [
+          {
+            "en": "I can have a simple conversation in four languages.",
+            "tr": [
+              "Dört dilde basit bir sohbet edebilirim.",
+              "duhrt DEEL-deh bah-SEET beer soh-BET eh-deh-bee-LEE-reem"
+            ],
+            "it": [
+              "Posso fare una semplice conversazione in quattro lingue.",
+              "POS-soh FAH-reh OO-nah SEM-plee-cheh kon-vehr-sah-TSYOH-neh een KWAHT-troh LEEN-gweh"
+            ],
+            "fr": [
+              "Je peux avoir une conversation simple en quatre langues.",
+              "zhuh puh ah-VWAHR ewn kon-vehr-sah-SYOHN SAM-plahn kat ruh LAHNG"
+            ],
+            "es": [
+              "Puedo tener una conversación sencilla en cuatro idiomas.",
+              "PWEH-doh teh-NEHR OO-nah kon-behr-sah-SYON sen-SEE-yah ehn KWAH-troh ee-DYOH-mahs"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
